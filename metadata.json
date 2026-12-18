@@ -1,0 +1,6 @@
+{
+  "name": "Alcovia Tool Layer",
+  "description": "Privacy-enforced HTTP tool layer, automated test suite, and API workbench for the Alcovia AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
